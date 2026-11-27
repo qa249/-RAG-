@@ -1,0 +1,31 @@
+# Python 缓存与运行文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# IDE 配置文件
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 日志与临时文件
+*.log
+*.tmp
+*.temp
+
+# 大文件/压缩包
+*.zip
+*.rar
+*.7z
+*.tar.gz
+doc/设备手册汇总.zip
+
+# 系统文件
+Thumbs.db
+.DS_Store
