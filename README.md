@@ -556,5 +556,3 @@ BGE-M3（约 2.2 GB）和 Reranker-large 冷启动加载。设 `BGE_DEVICE=cuda:
 
 ---
 
-
-<p align="center"><sub>本项目为学习/实践性质的知识库问答系统，未做生产级加固，请勿直接暴露于公网。</sub></p>
